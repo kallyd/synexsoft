@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SynexSoft - Em breve, soluções inovadoras em tecnologia. Desenvolvendo produtos e serviços de alta qualidade.">
+    <meta name="keywords" content="SynexSoft, tecnologia, software, desenvolvimento, soluções inovadoras">
+    <meta name="author" content="SynexSoft">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="SynexSoft - Em Breve">
+    <meta property="og:description" content="Estamos desenvolvendo soluções inovadoras em tecnologia. Em breve, você terá acesso a produtos e serviços de alta qualidade.">
+    <meta property="og:image" content="logo.png">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SynexSoft - Em Breve">
+    <meta name="twitter:description" content="Estamos desenvolvendo soluções inovadoras em tecnologia.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="apple-touch-icon" href="logo.png">
+    
+    <title>SynexSoft - Em Breve | Soluções Inovadoras em Tecnologia</title>
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "SynexSoft",
+        "description": "Soluções inovadoras em tecnologia",
+        "url": "https://synexsoft.com"
+    }
+    </script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="logo-container">
+            <img src="logo.png" alt="SynexSoft Logo" class="logo" loading="lazy" width="320" height="auto">
+        </div>
+        
+        <div class="content-section">
+            <h1 class="title">Em Breve</h1>
+            <p class="subtitle">Estamos desenvolvendo soluções inovadoras em tecnologia. Em breve, você terá acesso a produtos e serviços de alta qualidade.</p>
+            
+            <div class="divider"></div>
+            
+            <div class="status-section">
+                <div class="status-item">
+                    <div class="status-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                        </svg>
+                    </div>
+                    <span class="status-text">Desenvolvimento em andamento</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="loading-section">
+            <div class="loading-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do desenvolvimento">
+                <div class="loading-progress"></div>
+            </div>
+            <p class="loading-text">Carregando novidades...</p>
+        </div>
+        
+        <div class="email-section">
+            <h2 class="email-title">Seja notificado quando lançarmos</h2>
+            <form class="email-form" id="emailForm" aria-label="Formulário de notificação por email">
+                <div class="input-group">
+                    <input 
+                        type="email" 
+                        id="emailInput" 
+                        name="email" 
+                        placeholder="Seu melhor e-mail" 
+                        required 
+                        aria-label="Digite seu e-mail"
+                        aria-required="true"
+                        autocomplete="email"
+                    >
+                    <button type="submit" class="submit-btn" aria-label="Enviar e-mail">
+                        <span class="btn-text">Notificar-me</span>
+                        <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M22 2L11 13"/>
+                            <path d="M22 2l-7 20-4-9-9-4 20-7z"/>
+                        </svg>
+                    </button>
+                </div>
+                <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </div>
+    
+    <footer class="footer">
+        <p>&copy; 2024 SynexSoft. Todos os direitos reservados.</p>
+    </footer>
+    
+    <div class="animated-background">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+        <div class="blob blob-4"></div>
+        <div class="blob blob-5"></div>
+        <div class="blob blob-6"></div>
+    </div>
+    
+    <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+    
+    <script>
+        // Formulário de email
+        const emailForm = document.getElementById('emailForm');
+        const emailInput = document.getElementById('emailInput');
+        const formMessage = document.getElementById('formMessage');
+        
+        emailForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const email = emailInput.value.trim();
+            
+            if (!email) {
+                showMessage('Por favor, insira um e-mail válido.', 'error');
+                return;
+            }
+            
+            // Simulação de envio (substitua por sua API real)
+            try {
+                // Aqui você faria a chamada para sua API
+                // const response = await fetch('/api/subscribe', { method: 'POST', body: JSON.stringify({ email }) });
+                
+                // Simulação de sucesso
+                showMessage('Obrigado! Você será notificado quando lançarmos.', 'success');
+                emailInput.value = '';
+                
+                // Em produção, você faria:
+                // if (response.ok) {
+                //     showMessage('Obrigado! Você será notificado quando lançarmos.', 'success');
+                //     emailInput.value = '';
+                // } else {
+                //     showMessage('Erro ao processar. Tente novamente.', 'error');
+                // }
+            } catch (error) {
+                showMessage('Erro ao processar. Tente novamente.', 'error');
+            }
+        });
+        
+        function showMessage(text, type) {
+            formMessage.textContent = text;
+            formMessage.className = `form-message ${type}`;
+            
+            // Limpar mensagem após 5 segundos
+            setTimeout(() => {
+                formMessage.textContent = '';
+                formMessage.className = 'form-message';
+            }, 5000);
+        }
+        
+        // Melhorar acessibilidade do teclado
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                emailInput.blur();
+            }
+        });
+    </script>
+</body>
+</html>
+
